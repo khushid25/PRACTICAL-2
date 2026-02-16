@@ -1,0 +1,10 @@
+<html>
+<head>
+<title>Practical-02</title>
+</head>
+<body bgcolor="yellow">
+<h1 align="center">Khushi Dambhare</h1>
+<h2 align="center">CS25023</h2>
+<p> b tag is used to<b>bold any word</b>.<br> i tag is used to give any word<i> italic theme.</i>.<br> u is used to <u>underline any word</u></p>
+</body>
+</html>
